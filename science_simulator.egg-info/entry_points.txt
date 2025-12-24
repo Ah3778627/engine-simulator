@@ -1,0 +1,4 @@
+[console_scripts]
+human-body-simulator = human_body_simulator.cli:main
+physics-simulator = physics_simulator.cli:main
+plant-simulator = plant_simulator.cli:main
